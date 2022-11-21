@@ -7,7 +7,7 @@
 | last_name| string |
 | email | string |
 | phone | number |
-| care_giever | string | 
+| caregiver | string | 
 | uuid | sring |
  
 
@@ -16,9 +16,10 @@
 ### Opiekun
  * Przechodzi proces rejestracji
  * Tworzy zadania dla **Pacjenta**
- * Informacje o statusie zadania
- * Podgląd testów  
+ * Informacje o statusie i rezultacie zadania 
 
 ### Pacjent
  * Konto założone przez opiekuna
  * Robi zadania 
+ * Widzi listę zadań 
+ * Dostaje powiadomienia
