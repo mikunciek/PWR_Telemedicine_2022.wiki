@@ -1,6 +1,5 @@
 ## Użytkownicy
-* tabela: **User**
-* 
+> tabela: **User** 
 
 |Pole |typ|
 |------|----|
