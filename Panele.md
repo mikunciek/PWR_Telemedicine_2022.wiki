@@ -2,8 +2,7 @@
  * Poradnik (*Opiekuna*)
  * Lista pacjentów
    * Lista zadań dla pacjenta
-     * Ostatnie 20 zadań posortowane datą zakończenia
-     * (*Opcjonalnie*) Dodatkowe statystyki / lista niewykonanych zadań
+         * (*Opcjonalnie*) Dodatkowe statystyki / lista niewykonanych zadań
    * Dodawanie nowego zadania dla pacjenta    
 
 ## Pacjent
